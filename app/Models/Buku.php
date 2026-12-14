@@ -15,7 +15,8 @@ class Buku extends Model
         'judul',
         'penulis',
         'penerbit',
-        'tahun_terbit',
+        'tahun_terbit', 
+        'cover',
         'stok',
         // TODO 2: Tambahkan kolom 'cover' pada properti $fillable
     ];
